@@ -5,10 +5,10 @@ cask "revokd" do
   sha256 arm:   "2eeccfea61b0b0a8e344c8782cba78e9d539df7fde1dde77aa18bd43d50877cb",
          intel: "1046ec2b8eef7f43b6b286576af4c29535d7da56f39779142be8047907d3a643"
 
-  url "https://github.com/almostkrishna/revokd/releases/download/v#{version}/revokd-darwin-#{arch}.tar.gz"
+  url "https://github.com/codevamsi/revokd/releases/download/v#{version}/revokd-darwin-#{arch}.tar.gz"
   name "revokd"
   desc "Short-lived credentials for agent sessions"
-  homepage "https://github.com/almostkrishna/revokd"
+  homepage "https://github.com/codevamsi/revokd"
 
   binary "revokd"
 

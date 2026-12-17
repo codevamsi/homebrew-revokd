@@ -1,6 +1,6 @@
 # homebrew-revokd
 
 ```
-brew install almostkrishna/revokd/revokd
+brew install codevamsi/revokd/revokd
 revokd setup
 ```
