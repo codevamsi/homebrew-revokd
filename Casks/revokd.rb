@@ -2,17 +2,15 @@ cask "revokd" do
   arch arm: "arm64", intel: "amd64"
 
   version "0.1.0"
-  sha256 arm:   "1a222864a547c685c9677251e5280a99c4a3854e7696ad81540d152181e45267",
-         intel: "cf3f1e764357231a7a675c5e2bff89487991501bab2a726aa66f414a4e2f96c7"
+  sha256 arm:   "2eeccfea61b0b0a8e344c8782cba78e9d539df7fde1dde77aa18bd43d50877cb",
+         intel: "1046ec2b8eef7f43b6b286576af4c29535d7da56f39779142be8047907d3a643"
 
-  url "https://github.com/itskrishna21/revokd/releases/download/v#{version}/revokd-darwin-#{arch}"
+  url "https://github.com/almostkrishna/revokd/releases/download/v#{version}/revokd-darwin-#{arch}.tar.gz"
   name "revokd"
   desc "Short-lived credentials for agent sessions"
-  homepage "https://github.com/itskrishna21/revokd"
+  homepage "https://github.com/almostkrishna/revokd"
 
-  container type: :naked
-
-  binary "revokd-darwin-#{arch}", target: "revokd"
+  binary "revokd"
 
   caveats <<~EOS
     To finish, run:

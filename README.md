@@ -1,6 +1,6 @@
 # homebrew-revokd
 
 ```
-brew install itskrishna21/revokd/revokd
+brew install almostkrishna/revokd/revokd
 revokd setup
 ```
