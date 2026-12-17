@@ -15,7 +15,7 @@ cask "revokd" do
   # A downloaded ad-hoc signature is killed while the quarantine flag is set.
   postflight_steps do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}"], must_succeed: false
-    run "/usr/bin/xattr", args: ["-d", "com.apple.quarantine", "{{bin}}/revokd"], must_succeed: false
+    run "/usr/bin/xattr", args: ["-d", "com.apple.quarantine", "{{HOMEBREW_PREFIX}}/bin/revokd"], must_succeed: false
   end
 
   caveats <<~EOS
