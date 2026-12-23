@@ -1,9 +1,9 @@
 cask "revokd" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.0"
-  sha256 arm:   "2eeccfea61b0b0a8e344c8782cba78e9d539df7fde1dde77aa18bd43d50877cb",
-         intel: "1046ec2b8eef7f43b6b286576af4c29535d7da56f39779142be8047907d3a643"
+  version "0.2.0"
+  sha256 arm:   "a65711b9f988b8cb5e523911edea1a18d6123ef16b1e9ae7d83c5555292148ef",
+         intel: "76c020cea09bcec7d2213f7e84187571977d8b650a36b9d04c055d2e9a06579f"
 
   url "https://github.com/codevamsi/revokd/releases/download/v#{version}/revokd-darwin-#{arch}.tar.gz"
   name "revokd"
